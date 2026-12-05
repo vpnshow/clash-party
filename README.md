@@ -6,14 +6,17 @@
 
 **Clash Party** 是一款简单易用的基于 Clash Meta（Mihomo）核心的科学上网客户端。自 Clash for Windows 删库之后，又出现了很多 Clash 客户端。但相比之下，我觉得 **Clash Party** 是对新手很友好的。
 
-| 核对项 | 说明 |
-| --- | --- |
-| 平台 | Windows、macOS、Linux；按发布页选择系统与架构 |
-| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
-| 导入格式 | Clash/Mihomo 配置；订阅转换和覆写会影响最终配置 |
-| 权限 | 系统代理和 TUN 独立配置，权限按当前平台提示处理 |
+<a name="clash-party-get-subscription-url"></a>
 
-先导入并选中配置、选择策略组节点，再打开系统代理或 TUN。项目说明与操作入口见 [官方仓库](https://github.com/mihomo-party-org/clash-party)和 [官方文档](https://clashparty.org/)。
+## 获取订阅地址
+
+登录机场用户中心，复制 **Clash/Mihomo 格式的订阅地址**。已安装 Clash Party 时，可[用该地址导入订阅](#clash-party-import-subscription)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
 
 <a name="clash-party-download"></a>
 
@@ -23,20 +26,18 @@
 
 基于Mihomo核心的新一代网络代理工具，界面简介清晰，功能强大。支持所有主要桌面操作系统，能广泛满足不同用户的需求。
 
+| 核对项 | 说明 |
+| --- | --- |
+| 平台 | Windows、macOS、Linux；按发布页选择系统与架构 |
+| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
+| 导入格式 | Clash/Mihomo 配置；订阅转换和覆写会影响最终配置 |
+| 权限 | 系统代理和 TUN 独立配置，权限按当前平台提示处理 |
+
+先导入并选中配置、选择策略组节点，再打开系统代理或 TUN。项目说明与操作入口见 [官方仓库](https://github.com/mihomo-party-org/clash-party)和 [官方文档](https://clashparty.org/)。
+
 <a name="clash-party-subscription-setup"></a>
 
 ## Clash Party 添加订阅教程
-
-<a name="clash-party-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议**关闭浏览器自动翻译功能**，避免订阅链接被错误处理。
 
 <a name="clash-party-import-subscription"></a>
 
