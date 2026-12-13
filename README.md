@@ -1,6 +1,6 @@
 <a name="clash-party-tutorial"></a>
 
-# Clash Party 使用教程
+# Clash Party 下载与使用教程：订阅导入、节点配置与常见问题
 
 [查看 Eoht 原文](https://eoht.net/serve/antiwall/clash-party)
 
